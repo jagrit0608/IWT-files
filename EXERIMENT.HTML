@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect | Student Portal</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- 1. NAVIGATION MENU (Responsive & Consistent) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">CampusConnect</a>
+      <!-- Hamburger button for mobile screens -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portalNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="portalNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#dashboard">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">My Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#support">Help Desk</a></li>
+        </ul>
+        <div class="d-flex align-items-center text-white">
+          <span class="me-3 small">Welcome, <strong>Aarav Sharma</strong></span>
+          <button class="btn btn-outline-light btn-sm">Logout</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="container my-4">
+
+    <!-- 2. SYSTEM FEEDBACK MESSAGE (Dismissible Alert) -->
+    <div class="alert alert-warning alert-dismissible fade show shadow-sm" role="alert">
+      <strong>Reminder:</strong> Mid-semester exam registration closes this Friday at 5:00 PM.
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <!-- 3. DASHBOARD OVERVIEW (Visual Hierarchy with 3-Column Grid) -->
+    <section id="dashboard" class="mb-5">
+      <h2 class="h4 mb-3 text-dark">Academic Overview</h2>
+      <div class="row g-3">
+        <!-- Stat Card 1 -->
+        <div class="col-12 col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Attendance</h6>
+              <p class="display-6 fw-bold text-success mb-1">88%</p>
+              <small class="text-muted">Above the 75% minimum requirement</small>
+            </div>
+          </div>
+        </div>
+        <!-- Stat Card 2 -->
+        <div class="col-12 col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Current CGPA</h6>
+              <p class="display-6 fw-bold text-primary mb-1">8.6</p>
+              <small class="text-muted">Semester 4 • B.Tech CSE</small>
+            </div>
+          </div>
+        </div>
+        <!-- Stat Card 3 -->
+        <div class="col-12 col-md-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body">
+              <h6 class="text-muted text-uppercase small fw-bold">Pending Tasks</h6>
+              <p class="display-6 fw-bold text-danger mb-1">2</p>
+              <small class="text-muted">Next due: Web Dev Lab Assignment</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TWO-COLUMN LAYOUT: COURSES (8 Cols) + HELP FORM (4 Cols) -->
+    <div class="row g-4">
+      
+      <!-- Left Column: Enrolled Courses -->
+      <section id="courses" class="col-12 col-lg-8">
+        <div class="card border-0 shadow-sm">
+          <div class="card-header bg-white py-3 d-flex justify-content-between align-items-center">
+            <h3 class="h5 mb-0">Enrolled Courses</h3>
+            <span class="badge bg-primary rounded-pill">Spring 2026</span>
+          </div>
+          <div class="card-body">
+            <!-- Course Item 1 -->
+            <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+              <div>
+                <h4 class="h6 mb-1 fw-bold">CS-204: Web Technologies</h4>
+                <p class="small text-muted mb-0">Prof. Meera Nair • Mon & Wed (10:00 AM)</p>
+              </div>
+              <button class="btn btn-sm btn-primary">View Syllabus</button>
+            </div>
+            <!-- Course Item 2 -->
+            <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+              <div>
+                <h4 class="h6 mb-1 fw-bold">CS-208: Database Management</h4>
+                <p class="small text-muted mb-0">Dr. R. K. Verma • Tue & Thu (11:30 AM)</p>
+              </div>
+              <button class="btn btn-sm btn-primary">View Syllabus</button>
+            </div>
+            <!-- Course Item 3 -->
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <h4 class="h6 mb-1 fw-bold">MA-201: Discrete Mathematics</h4>
+                <p class="small text-muted mb-0">Prof. S. Gill • Fri (09:00 AM)</p>
+              </div>
+              <button class="btn btn-sm btn-outline-secondary">Materials Locked</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Student Query Form + Interactive Feedback -->
+      <section id="support" class="col-12 col-lg-4">
+        <div class="card border-0 shadow-sm">
+          <div class="card-header bg-white py-3">
+            <h3 class="h5 mb-0">Student Help Desk</h3>
+          </div>
+          <div class="card-body">
+            
+            <!-- Hidden Success Feedback Message (Shown on submit) -->
+            <div id="formFeedback" class="alert alert-success d-none" role="alert">
+              <strong>Submitted!</strong> Your request has been sent to the admin office.
+            </div>
+
+            <form id="supportForm">
+              <div class="mb-3">
+                <label for="rollNo" class="form-label small fw-bold">Roll Number</label>
+                <input type="text" class="form-control" id="rollNo" placeholder="e.g., 2024CS104" required>
+              </div>
+              <div class="mb-3">
+                <label for="issueCategory" class="form-label small fw-bold">Category</label>
+                <select class="form-select" id="issueCategory" required>
+                  <option value="" selected disabled>Choose an option...</option>
+                  <option value="attendance">Attendance Correction</option>
+                  <option value="fees">Fee Receipt Issue</option>
+                  <option value="idcard">Lost ID Card</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="queryText" class="form-label small fw-bold">Message</label>
+                <textarea class="form-control" id="queryText" rows="3" placeholder="Briefly describe your issue..." required></textarea>
+              </div>
+              <!-- Primary Action Button -->
+              <button type="submit" class="btn btn-primary w-100">Submit Request</button>
+            </form>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer class="bg-white border-top text-center py-3 mt-auto">
+    <small class="text-muted">&copy; 2026 CampusConnect Student Portal • Need urgent help? Call Ext. 402</small>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle (Required for mobile menu & dismissible alerts) -->
+  <script src="https://jsdelivr.net"></script>
+
+  <!-- Simple 6-line script to show form feedback without reloading -->
+  <script>
+    document.getElementById('supportForm').addEventListener('submit', function(event) {
+      event.preventDefault(); // Stops page refresh
+      document.getElementById('formFeedback').classList.remove('d-none'); // Shows green alert
+      this.reset(); // Clears form inputs
+    });
+  </script>3
+</body>
+</html>

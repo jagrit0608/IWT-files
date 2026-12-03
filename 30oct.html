@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrected Layout</title>
+    <style>
+        * 
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: white;
+        }
+
+        .container {
+            width: 800px;
+            height: 500px;
+            display: flex;
+            background: #e0e0e0;
+        
+        }
+
+       
+        .left-column {
+            flex: 1;
+            background-color:red;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            padding: 15px;
+        }
+
+        .section-1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .sub-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 10px;
+        }
+
+        .section-1a {
+            flex: 1;
+            background-color: #8fa342; 
+            
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        .section-1b {
+            flex: 1;
+            background-color: #337ab7; /* Blue */
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+       
+        .section-2 {
+            flex: 1;
+            background-color: #8fa342; /* Olive Green */
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-start;
+            padding: 15px;
+            font-size: 24px;
+        }
+
+        .section-3 {
+            flex: 1;
+            background-color: #5913c9; /* Olive Green */
+            display: flex;
+            justify-content: flex-start;
+           
+            padding: 20px;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Left Column -->
+        <div class="left-column">
+            <div class="section-1">1</div>
+            <div class="sub-container">
+                <div class="section-1a">1a</div>
+                <div class="section-1b">1b</div>
+            </div>
+        </div>
+
+       
+        <div class="section-2">2</div>
+
+        <div class="section-3">3</div>
+    </div>
+
+</body>
+</html>

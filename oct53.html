@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<body style="background-color:lightgrey;">
+
+    <h2 style="border-bottom:2px solid rgb(255, 0, 128);">Application Form</h2>
+
+    <form>
+        <!-- First Name -->
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="name"><br><br>
+
+        <!-- Last Name -->
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname"><br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <!-- Comments -->
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" placeholder="enter comments"></textarea><br><br>
+
+        <!-- Language -->
+        <label>Language:</label><br>
+        <input type="checkbox" id="hindi" name="language" value="Hindi" checked>
+        <label for="hindi">Hindi</label>
+        <input type="checkbox" id="english" name="language" value="English">
+        <label for="english">English</label>
+        <input type="checkbox" id="punjabi" name="language" value="Punjabi">
+        <label for="punjabi">Punjabi</label><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <br>
+        <br>
+
+        <!-- Select fruit -->
+        <label for="fruit">Select fruit:</label>
+        <select id="fruit" name="fruit">
+            <option>----select----</option>
+            <option>Apple</option>
+            <option>Banana</option>
+            <option>Mango</option>
+        </select><br><br>
+
+        <!-- Resume upload -->
+        <label for="resume">Select Resume:</label>
+        <input type="file" id="resume" name="resume"><br><br>
+
+        <!-- Buttons -->
+        <button type="submit">REGISTER</button>
+        <button type="reset">Reset</button>
+        <button type="button">OK</button>
+    </form>
+
+</body>
+</html>
